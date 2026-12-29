@@ -31,6 +31,16 @@ Pon breakpoints en el constructor de Person y en ageOn para inspeccionar las fec
 La versión final está en la raíz. Las variantes se prepararon con asistencia.
 Para verificar una variante, entra en su carpeta y ejecuta `mvn clean test`.
 
+### Repeticiones personales
+
+- [Repetición personal 01](repeticiones-personales/01): realizada el
+  2026-12-29 con `Person` como clase normal con getters y datos de Marta.
+  `Main` imprimió «Marta tiene 25 años», `PersonTest` pasó, y se practicó
+  el depurador con breakpoints y el renombrado con Shift+F6. El proceso,
+  errores y ayuda recibida están en su
+  [registro](repeticiones-personales/01/REGISTRO.md).
+- Repeticiones personales 02 y 03: pendientes en sesiones separadas.
+
 ## Verificación
 
 El 2026-12-29 cloné el repositorio en una carpeta nueva, lo abrí en IntelliJ IDEA
