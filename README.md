@@ -23,7 +23,6 @@ Pon breakpoints en el constructor de Person y en ageOn para inspeccionar las fec
 ## Estructura
 
 - `src/main/java` contiene `Main`, `Person`.
-- `src/main/resources` contiene los datos de ejemplo cuando se necesitan.
 - `src/test/java` contiene las pruebas JUnit.
 
 ## Repeticiones
@@ -34,7 +33,12 @@ Para verificar una variante, entra en su carpeta y ejecuta `mvn clean test`.
 
 ## Verificación
 
-La versión raíz pasó 2 pruebas con JDK 17. También se verificaron las dos variantes.
+El 2026-12-29 cloné el repositorio en una carpeta nueva, lo abrí en IntelliJ IDEA
+con Microsoft OpenJDK 17 y comprobé la versión raíz: `Main` imprimió
+«Lucía tiene 24 años» y `PersonTest` pasó sus 2 pruebas. También practiqué el
+buscador con Shift dos veces, el depurador con breakpoints en el constructor de
+`Person` y en `ageOn`, y el renombrado con Shift+F6 de la variable `person` a
+`lucia`, volviendo a ejecutar `Main` y las pruebas.
 
 ## Vídeo
 
